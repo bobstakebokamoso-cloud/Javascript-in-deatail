@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>
+            the js string method
+        </h2>
+
+        <p>
+            the string method can convert a number to a string
+        </p>
+
+        <p id="number"></p>
+        <p id="string"></p>
+        <p id="result"></p>
+
+        <script>
+            var x=70;
+            var y=90;
+
+            document.getElementById("number").innerHTML=x+y;
+            document.getElementById("string").innerHTML = String(x)+String(y);
+
+            //take a look a arrow function
+            add = (a,b)=> a+b;
+            document.getElementById("result").innerHTML = add(4,6);
+        </script>
+    </body>
+</html>
